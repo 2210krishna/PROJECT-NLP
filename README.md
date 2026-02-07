@@ -77,6 +77,8 @@ Load and clean stock price data
 
 Visualize historical price trends
 
+Time series decomposition was performed to analyze the underlying components of the stock price series. 
+
 Perform stationarity testing using ADF test
 
 Apply differencing to achieve stationarity
